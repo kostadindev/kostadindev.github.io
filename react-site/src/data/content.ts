@@ -397,7 +397,7 @@ export const news = [
     date: "Dec 2026",
     location: "Online",
     title: "First place, Cosmos Institute × Inherent essay competition",
-    description: "My essay with Ariella Shulman, *Human Judgment is Worth the Investment*, won first place in the AI for Human Judgment essay competition (450+ entries). It proposes pro-human orchestration: allocating work so that organizations invest a set share of output in human judgment.",
+    description: "Ariella Shulman and I won first place in the AI for Human Judgment essay competition (450+ entries) with our essay, *Human Judgment is Worth the Investment*. In it we propose pro-human orchestration: allocating work so that organizations invest a set share of output in human judgment.",
     link: "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners",
   },
   {
