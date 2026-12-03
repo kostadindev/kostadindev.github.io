@@ -216,14 +216,14 @@ export const education = [
   {
     institution: "University of Cambridge",
     degree: "Doctor of Philosophy in Human-Inspired AI",
-    details: ["TRACE Lab · Queens' College", "Co-supervised by Umang Bhatt and Adrian Weller", "October 2026 – Present"],
+    details: ["TRACE Lab · Queens' College", "Co-supervised by Umang Bhatt and Adrian Weller", "Security and safety in multi-agent human–AI orchestration, including budgeted monitoring of agent swarms", "October 2026 – Present"],
     link: "https://www.chia.cam.ac.uk/",
     logo: "./images/cambridge-logo-trim.png"
   },
   {
     institution: "University of Cambridge",
     degree: "Master of Philosophy in Human-Inspired AI",
-    details: ["TRACE Lab · Homerton College", "Cambridge AI Research Society", "Awarded with Distinction (82.6/100)"],
+    details: ["TRACE Lab · Homerton College", "Cambridge AI Research Society", "Distinction (82.6/100), ranked 1st of 26"],
     link: "https://www.chia.cam.ac.uk/",
     transcript: "./documents/cambridge_transcript.pdf",
     logo: "./images/cambridge-logo-trim.png"
@@ -249,14 +249,12 @@ export const education = [
 ];
 
 export const skills = {
-  "Programming Languages": ["Python", "JavaScript", "TypeScript"],
-  "Frontend": ["Angular", "React", "Tailwind"],
-  "Backend & APIs": ["FastAPI", "NodeJS", "Express", "Flask"],
-  "Databases": ["MongoDB", "Elastic Search", "Pinecone", "PostgreSQL", "Redis"],
-  "Data Science & ML": ["Pandas", "NumPy", "Scikit-learn", "Plotly"],
-  "Deep Learning": ["PyTorch", "Hugging Face"],
-  "AI Frameworks": ["LangChain", "LangGraph"],
-  "DevOps": ["Docker"]
+  "Research": ["AI safety and security", "Human–AI orchestration", "Multi-agent systems", "Bayesian skill modelling"],
+  "Programming": ["Python", "TypeScript"],
+  "Machine Learning": ["PyTorch", "scikit-learn"],
+  "Agents & Evals": ["LangGraph", "Google ADK", "Inspect AI"],
+  "Data & Infra": ["PostgreSQL", "MongoDB", "Elasticsearch", "Pinecone", "Redis", "Docker"],
+  "Web": ["React", "Angular", "FastAPI", "Node.js"]
 };
 
 export const certificates = [
@@ -288,11 +286,12 @@ export const experience = [
     period: "May 2022 – September 2025",
     logo: "./images/stellar-cyber-logo-trim.png",
     highlights: [
-      "Designed a multi-agent system that triages security cases, correlating alerts with LLMs and writing summaries for analysts. Shown as the main demo at RSA 2025 and Black Hat 2025.",
-      "Built the chat interface, session management and charts for Open XDR Investigator, an AI assistant that turns questions into Elasticsearch queries (RSA 2024, Black Hat 2024).",
-      "Added two-way WebSocket communication and parallel data and LLM requests, cutting average response time by 70%.",
-      "Built GPT-based agents for log analysis, product metrics, connector normalisation and data-source classification.",
-      "Kept test coverage above 90% on my components and reduced bug reports by 34% year over year."
+      "Core engineer for the autonomous security operations (AutoSOC) system, where a multi-agent architecture triages and correlates alerts into cases. This work was the main contribution at RSA 2025 and Black Hat 2025.",
+      "Built the interface for the Open XDR Investigator, an AI copilot that searches for and visualises security alerts from natural language. This work was the main demonstration at RSA and Black Hat 2024.",
+      "Reduced latency of our GenAI products by 70% and strengthened their reliability through parallelisation and streaming.",
+      "Built custom agents for log analysis, product metrics, connector normalisation and data-source classification, improving data ingestion and monitorability.",
+      "Maintained over 95% test coverage and reduced bug filings by 34% year on year across owned components.",
+      "Exceeded expectations in performance reviews across all years."
     ]
   },
   {
@@ -377,6 +376,13 @@ export const teaching = [
 ];
 
 export const news = [
+  {
+    date: "Dec 2026",
+    location: "Online",
+    title: "First place, Cosmos Institute × Inherent essay competition",
+    description: "My essay with Ariella Shulman, *Human Judgment is Worth the Investment*, won first place in the AI for Human Judgment essay competition (450+ entries). It proposes pro-human orchestration: allocating work so that organizations invest a set share of output in human judgment.",
+    link: "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners",
+  },
   {
     date: "Oct 2026",
     location: "Cambridge, UK",
