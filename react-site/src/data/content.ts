@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Kostadin Devedzhiev",
   email: "kgd26@cam.ac.uk",
-  tagline: "PhD Student, Trustworthy AI Lab, University of Cambridge",
+  tagline: "PhD Student, TRACE (Trustworthy AI) Lab, University of Cambridge",
   cvUrl: "./documents/cv.pdf",
   avatar: "./images/headshot.jpg",
   bio: [
@@ -234,7 +234,7 @@ export const education = [
     degree: "Bachelor of Science in Computer Science and Applied Mathematics & Statistics",
     details: [
       "Computer Science Honors Program",
-      "Artificial Intelligence & Data Science Specialization",
+      "Artificial Intelligence & Data Science Specialisation",
       "Summa Cum Laude | 3.89/4.00 GPA"
     ],
     transcript: "./documents/sbu_transcript.pdf",
@@ -254,7 +254,7 @@ export const honours = [
     title: "First Place, AI for Human Judgment Essay Competition",
     organization: "Cosmos Institute × Inherent",
     date: "Dec 2026",
-    description: "With Ariella Shulman, for *Human Judgment is Worth the Investment*, an essay on pro-human orchestration: allocating work so that organizations invest a set share of output in human judgment. Chosen from 450+ entries.",
+    description: "With Ariella Shulman, for *Human Judgment is Worth the Investment*, an essay on pro-human orchestration: allocating work so that organisations invest a set share of output in human judgment. Chosen from 450+ entries.",
     link: "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners"
   },
   {
@@ -336,29 +336,31 @@ export const experience = [
       "Built an annotation tool that gives more AI help as the model improves."
     ]
   },
-  {
-    title: "Software Engineering Intern",
-    company: "Vivansa",
-    location: "Sofia, Bulgaria",
-    period: "June 2019 – August 2019",
-    logo: "./images/vivansa-logo-trim.png",
-    highlights: [
-      "Improved the front-end components of a CRM.",
-      "Found and fixed incorrect database entries and added automated data cleaning."
-    ]
-  },
-  {
-    title: "Creative Electronic Media Assistant",
-    company: "University of Hawaii at Hilo",
-    location: "Hilo, HI",
-    period: "March 2020 – May 2020",
-    logo: "./images/hawaii-hilo-logo-trim.png",
-    highlights: [
-      "Built an API for a hologram display.",
-      "Built the Data Visualization Lab website.",
-      "Maintained the lab's computers and 3D printers."
-    ]
-  }
+  // Hidden for now (Dec 2026), early role — restore to show again:
+  // {
+  //   title: "Software Engineering Intern",
+  //   company: "Vivansa",
+  //   location: "Sofia, Bulgaria",
+  //   period: "June 2019 – August 2019",
+  //   logo: "./images/vivansa-logo-trim.png",
+  //   highlights: [
+  //     "Improved the front-end components of a CRM.",
+  //     "Found and fixed incorrect database entries and added automated data cleaning."
+  //   ]
+  // },
+  // Hidden for now (Dec 2026), early role — restore to show again:
+  // {
+  //   title: "Creative Electronic Media Assistant",
+  //   company: "University of Hawaii at Hilo",
+  //   location: "Hilo, HI",
+  //   period: "March 2020 – May 2020",
+  //   logo: "./images/hawaii-hilo-logo-trim.png",
+  //   highlights: [
+  //     "Built an API for a hologram display.",
+  //     "Built the Data Visualization Lab website.",
+  //     "Maintained the lab's computers and 3D printers."
+  //   ]
+  // }
 ];
 
 export const teaching = [
@@ -377,20 +379,22 @@ export const teaching = [
     period: "August 2020 – May 2021",
     description: "Teaching assistant for Applied Linear Algebra for two semesters: weekly office hours and grading."
   },
-  {
-    title: "Linear Algebra Grader",
-    institution: "University of Hawaii at Hilo",
-    location: "Hilo, HI",
-    period: "March 2020 – May 2020",
-    description: "Graded exams and homework for MATH 311: Linear Algebra."
-  },
-  {
-    title: "Computer Science Grader",
-    institution: "University of Hawaii at Hilo",
-    location: "Hilo, HI",
-    period: "October 2019 – December 2019",
-    description: "Graded assignments for CS 150: Introduction to Computer Science."
-  }
+  // Hidden for now (Dec 2026), early role — restore to show again:
+  // {
+  //   title: "Linear Algebra Grader",
+  //   institution: "University of Hawaii at Hilo",
+  //   location: "Hilo, HI",
+  //   period: "March 2020 – May 2020",
+  //   description: "Graded exams and homework for MATH 311: Linear Algebra."
+  // },
+  // Hidden for now (Dec 2026), early role — restore to show again:
+  // {
+  //   title: "Computer Science Grader",
+  //   institution: "University of Hawaii at Hilo",
+  //   location: "Hilo, HI",
+  //   period: "October 2019 – December 2019",
+  //   description: "Graded assignments for CS 150: Introduction to Computer Science."
+  // }
 ];
 
 export const news = [
@@ -398,7 +402,7 @@ export const news = [
     date: "Dec 2026",
     location: "Online",
     title: "First place, Cosmos Institute × Inherent essay competition",
-    description: "Ariella Shulman and I won first place in the AI for Human Judgment essay competition (450+ entries) with our essay, *Human Judgment is Worth the Investment*. In it we propose pro-human orchestration: allocating work so that organizations invest a set share of output in human judgment.",
+    description: "Ariella Shulman and I won first place in the AI for Human Judgment essay competition (450+ entries) with our essay, *Human Judgment is Worth the Investment*. In it we propose pro-human orchestration: allocating work so that organisations invest a set share of output in human judgment.",
     link: "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners",
   },
   {

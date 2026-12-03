@@ -1,5 +1,5 @@
 import { Separator } from '@/components/ui/separator';
-import { education, certificates, moreCertificatesUrl } from '../data/content';
+import { education } from '../data/content';
 import Highlight from './Highlight';
 import Logo from './Logo';
 import SectionHeader, { Section } from './SectionHeader';
@@ -37,6 +37,7 @@ export default function Education() {
         ))}
       </ul>
 
+      {/* Hidden for now (Dec 2026): Certifications. Restore this block and the imports to show again.
       <SectionHeader title="Certifications" level="h3" />
       <ul className="grid gap-4">
         {certificates.map((cert) => (
@@ -51,6 +52,7 @@ export default function Education() {
       <Body className="mt-4">
         <Highlight href={moreCertificatesUrl}>More certifications</Highlight>
       </Body>
+      */}
     </Section>
   );
 }

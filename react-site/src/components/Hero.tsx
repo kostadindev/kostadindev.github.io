@@ -31,7 +31,7 @@ export default function Hero() {
           <h1 id="about-title" className="text-3xl font-semibold tracking-tight">
             Kostadin Devedzhiev
           </h1>
-          <Body muted className="mt-1">PhD student, Trustworthy AI Lab, University of Cambridge</Body>
+          <Body muted className="mt-1">PhD student, TRACE (Trustworthy AI) Lab, University of Cambridge</Body>
 
           <Body className="mt-4">
             I study multi-agent human–AI systems, with a focus on AI security and safety, at Cambridge's{' '}

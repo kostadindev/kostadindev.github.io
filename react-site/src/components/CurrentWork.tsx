@@ -3,7 +3,6 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
-import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { cn } from '@/lib/utils';
 import { currentWork } from '../data/content';
 import Highlight from './Highlight';
@@ -107,20 +106,21 @@ function renderDescription(text: string) {
   });
 }
 
+const LINK_LABELS: Record<string, string> = {
+  thesis: 'Thesis', poster: 'Poster', presentation: 'Slides', slides: 'Slides', docs: 'Docs',
+  github: 'GitHub', pypi: 'PyPI', paper: 'Paper', website: 'Website', demo: 'Demo', video: 'Video',
+};
+
 export function LinkButtons({ links }: { links: { type: string; url: string }[] }) {
   return (
     <div className="flex flex-wrap gap-1">
       {links.map((link) => (
-        <Tooltip key={link.url}>
-          <TooltipTrigger asChild>
-            <Button asChild variant="ghost" size="icon" className="text-muted-foreground">
-              <a href={link.url} target="_blank" rel="noopener" aria-label={link.type}>
-                <LinkIcon type={link.type} />
-              </a>
-            </Button>
-          </TooltipTrigger>
-          <TooltipContent className="capitalize">{link.type}</TooltipContent>
-        </Tooltip>
+        <Button key={link.url} asChild variant="ghost" size="sm" className="text-muted-foreground">
+          <a href={link.url} target="_blank" rel="noopener">
+            <LinkIcon type={link.type} />
+            {LINK_LABELS[link.type] ?? link.type.charAt(0).toUpperCase() + link.type.slice(1)}
+          </a>
+        </Button>
       ))}
     </div>
   );
