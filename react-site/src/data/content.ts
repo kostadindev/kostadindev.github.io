@@ -248,6 +248,23 @@ export const education = [
   }
 ];
 
+export const honours = [
+  {
+    title: "First Place, AI for Human Judgment Essay Competition",
+    organization: "Cosmos Institute × Inherent",
+    date: "Dec 2026",
+    description: "With Ariella Shulman, for *Human Judgment is Worth the Investment*, an essay on pro-human orchestration: allocating work so that organizations invest a set share of output in human judgment. Chosen from 450+ entries.",
+    link: "https://blog.cosmos-institute.org/p/ai-for-human-judgment-the-winners"
+  },
+  {
+    title: "Alignment Fellowship (technical track)",
+    organization: "Cambridge AI Safety Hub",
+    date: "Oct 2026",
+    description: "Selected for the technical track of the Cambridge AI Safety Hub's Alignment Fellowship.",
+    link: "https://caish.org/"
+  }
+];
+
 export const skills = {
   "Research": ["AI safety and security", "Human–AI orchestration", "Multi-agent systems", "Bayesian skill modelling"],
   "Programming": ["Python", "TypeScript"],
@@ -505,6 +522,7 @@ export const navItems = [
   { name: "Work", href: "#work" },
   { name: "Publications", href: "#publications" },
   { name: "Education", href: "#education" },
+  { name: "Honours", href: "#honours" },
   { name: "Experience", href: "#experience" },
   { name: "Projects", href: "#projects" },
 ];

@@ -12,6 +12,7 @@ import CurrentWork from './components/CurrentWork';
 import Projects from './components/Projects';
 import Publications from './components/Publications';
 import Education from './components/Education';
+import Honours from './components/Honours';
 import Experience from './components/Experience';
 import Footer from './components/Footer';
 
@@ -25,6 +26,7 @@ function App() {
         <CurrentWork />
         <Publications />
         <Education />
+        <Honours />
         <Experience />
         <Projects />
         {/* hidden for now (user request, Nov 2026): <Skills /> */}
