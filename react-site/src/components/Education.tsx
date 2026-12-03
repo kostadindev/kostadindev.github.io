@@ -10,10 +10,10 @@ export default function Education() {
     <Section id="education">
       <SectionHeader id="education-title" title="Education" />
 
-      <ul className="mb-12">
+      <ul className="mb-8">
         {education.map((edu, i) => (
           <li key={`${edu.institution} · ${edu.degree}`}>
-            {i > 0 && <Separator className="my-6" />}
+            {i > 0 && <Separator className="my-4" />}
             <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:gap-6">
               <Logo src={edu.logo} alt={edu.institution} />
               <div className="min-w-0 flex-1">

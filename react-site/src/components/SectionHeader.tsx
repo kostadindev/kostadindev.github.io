@@ -12,7 +12,7 @@ export function Section({ id, children }: { id?: string; children: React.ReactNo
     <section id={id} aria-labelledby={id ? `${id}-title` : undefined}>
       <PageColumn>
         <Separator />
-        <div className="py-12 sm:py-14">{children}</div>
+        <div className="py-8 sm:py-10">{children}</div>
       </PageColumn>
     </section>
   );
@@ -29,7 +29,7 @@ interface Props {
 export default function SectionHeader({ title, subtitle, id, level = 'h2' }: Props) {
   const Heading = level;
   return (
-    <div className="mb-6">
+    <div className="mb-4">
       <Heading id={id} className="text-2xl font-semibold tracking-tight">
         {title}
       </Heading>

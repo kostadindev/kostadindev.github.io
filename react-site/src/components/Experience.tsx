@@ -11,10 +11,10 @@ export default function Experience() {
     <Section id="experience">
       <SectionHeader id="experience-title" title="Work experience" />
 
-      <ul className="mb-12">
+      <ul className="mb-8">
         {experience.map((job, i) => (
           <li key={`${job.company}-${job.title}`}>
-            {i > 0 && <Separator className="my-6" />}
+            {i > 0 && <Separator className="my-4" />}
             <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:gap-6">
               <Logo src={job.logo} alt={job.company} />
               <div className="min-w-0 flex-1">

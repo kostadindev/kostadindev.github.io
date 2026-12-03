@@ -59,7 +59,7 @@ export default function News() {
       <ul>
         {items.map((item, i) => (
           <li key={item.title}>
-            {i > 0 && <Separator className="my-4" />}
+            {i > 0 && <Separator className="my-3" />}
             <div className="grid gap-1 sm:grid-cols-[9rem_1fr] sm:gap-6">
               <div>
                 <p className="text-sm">

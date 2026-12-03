@@ -9,7 +9,7 @@ export function ItemTitle({ className, children, as: Tag = 'h3' }: P & { as?: 'h
 }
 
 export function Body({ className, children, muted = false }: P & { muted?: boolean }) {
-  return <p className={cn('leading-7', muted && 'text-muted-foreground', className)}>{children}</p>;
+  return <p className={cn('leading-relaxed', muted && 'text-muted-foreground', className)}>{children}</p>;
 }
 
 export function Meta({ className, children }: P) {

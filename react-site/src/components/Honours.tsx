@@ -15,7 +15,7 @@ export default function Honours() {
     <Section id="honours">
       <SectionHeader id="honours-title" title="Honours & Fellowships" />
 
-      <ul className="grid gap-6">
+      <ul className="grid gap-4">
         {honours.map((h) => (
           <li key={h.title}>
             <div className="flex flex-wrap items-baseline justify-between gap-x-4">

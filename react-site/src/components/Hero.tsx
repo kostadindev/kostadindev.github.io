@@ -20,7 +20,7 @@ export default function Hero() {
 
   return (
     <section id="about" aria-labelledby="about-title">
-      <PageColumn className="grid items-start gap-6 py-10 sm:grid-cols-[15rem_1fr] sm:gap-10 sm:py-14">
+      <PageColumn className="grid items-start gap-6 py-8 sm:grid-cols-[15rem_1fr] sm:gap-8 sm:py-10">
         <img
           src={personalInfo.avatar}
           alt={personalInfo.name}
@@ -33,7 +33,7 @@ export default function Hero() {
           </h1>
           <Body muted className="mt-1">PhD student, Trustworthy AI Lab, University of Cambridge</Body>
 
-          <Body className="mt-5">
+          <Body className="mt-4">
             I study multi-agent human–AI systems, with a focus on AI security and safety, at Cambridge's{' '}
             <Highlight href="https://www.chia.cam.ac.uk/">Centre for Human-Inspired AI</Highlight> (CHIA), supervised
             by <Highlight href="https://umangsbhatt.github.io/">Professor Umang Bhatt</Highlight> and{' '}
