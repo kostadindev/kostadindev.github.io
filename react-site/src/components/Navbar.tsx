@@ -48,11 +48,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b bg-background">
       <PageColumn className="flex h-16 items-center gap-2">
-        <a href="#about" className="mr-auto font-semibold">
-          {personalInfo.name}
-        </a>
-
-        <nav aria-label="Main" className="hidden items-center gap-1 md:flex">
+        <nav aria-label="Main" className="mx-auto hidden items-center gap-1 md:flex">
           {links()}
           <Button asChild variant="outline" className="ml-2">
             <a href={personalInfo.cvUrl} target="_blank" rel="noopener">
@@ -63,7 +59,7 @@ export default function Navbar() {
 
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger asChild>
-            <Button variant="ghost" size="icon" className="md:hidden" aria-label="Open menu">
+            <Button variant="ghost" size="icon" className="ml-auto md:hidden" aria-label="Open menu">
               <Menu />
             </Button>
           </SheetTrigger>

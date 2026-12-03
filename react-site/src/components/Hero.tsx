@@ -24,7 +24,7 @@ export default function Hero() {
         <img
           src={personalInfo.avatar}
           alt={personalInfo.name}
-          className="size-44 rounded-lg object-cover object-top sm:size-60"
+          className="size-44 justify-self-center rounded-lg object-cover object-top sm:size-60 sm:self-center"
         />
 
         <div>
