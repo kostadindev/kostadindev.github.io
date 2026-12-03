@@ -129,7 +129,7 @@ export function LinkButtons({ links }: { links: { type: string; url: string }[] 
 export default function CurrentWork() {
   return (
     <Section id="work">
-      <SectionHeader id="work-title" title="Research & building" subtitle="My MPhil thesis and the platform I built alongside it." />
+      <SectionHeader id="work-title" title="Research & building" subtitle="My MPhil thesis and skillinfer, the open-source package that implements it." />
 
       <div className="grid gap-8">
         {currentWork.map((project) => {

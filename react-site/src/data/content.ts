@@ -20,7 +20,7 @@ export const personalInfo = {
 export const currentWork = [
   {
     title: "Ad Hoc Human–AI Orchestration via Skill Inference",
-    description: "My MPhil thesis at Cambridge (Distinction). It estimates what people and AI models are good at from a few observations. Each person's ability is modelled as a Bayesian belief over a taxonomy of skills. Because skills are correlated, one observation also updates related skills, so profiles become accurate with fewer observations than scoring each skill separately. The method is released as [skillinfer](https://kostadindev.github.io/skillinfer) and used in [Tailor](https://tailorworkflow.com).",
+    description: "My MPhil thesis at Cambridge (Distinction). It estimates what people and AI models are good at from a few observations. Each person's ability is modelled as a Bayesian belief over a taxonomy of skills. Because skills are correlated, one observation also updates related skills, so profiles become accurate with fewer observations than scoring each skill separately. The method is released as [skillinfer](https://kostadindev.github.io/skillinfer).",
     tags: ["Human-AI Orchestration", "Bayesian Inference", "Agentic AI"],
     links: [
       { type: "thesis", url: "./documents/thesis/thesis.pdf" },
@@ -37,15 +37,16 @@ export const currentWork = [
       { kind: "component", name: "skill-covariance", caption: "Skill covariance: observing Mathematics also updates related skills" }
     ]
   },
-  {
-    title: "Tailor",
-    description: "A platform for building workflows that combine AI agents with human review. It has a visual workflow builder and four levels of human control, from fully automated to human-led. It is aimed at regulated fields such as healthcare, finance and law.",
-    tags: ["Human-AI Orchestration", "Agentic AI", "Human-in-the-Loop"],
-    links: [
-      { type: "website", url: "https://tailorworkflow.com" }
-    ],
-    image: "./images/tailor-cover.png"
-  }
+  // Hidden for now (Dec 2026) — restore to show Tailor again:
+  // {
+  //   title: "Tailor",
+  //   description: "A platform for building workflows that combine AI agents with human review. It has a visual workflow builder and four levels of human control, from fully automated to human-led. It is aimed at regulated fields such as healthcare, finance and law.",
+  //   tags: ["Human-AI Orchestration", "Agentic AI", "Human-in-the-Loop"],
+  //   links: [
+  //     { type: "website", url: "https://tailorworkflow.com" }
+  //   ],
+  //   image: "./images/tailor-cover.png"
+  // }
   // Hidden for now — restore to show again:
   // {
   //   title: "MARL-Align",
@@ -442,13 +443,14 @@ export const news = [
     description: "Attended the UK Information Commissioner's Office workshop on AI transparency and personal data in foundation model training. [Report](documents/misc/pii-expansion.html) [Slide](documents/misc/kostadin-ico-slide.pdf)",
     link: "https://ico.org.uk/global/know-your-data/#ICO",
   },
-  {
-    date: "Feb 2026",
-    location: "New Delhi, India",
-    title: "IndiaAI Research Symposium",
-    description: "Presented [Tailor](https://tailorworkflow.com) for the TRACE Lab at the IndiaAI Impact Summit.",
-    link: "https://impact.indiaai.gov.in/events/research-symposium",
-  },
+  // Hidden for now (Dec 2026), presented Tailor — restore to show again:
+  // {
+  //   date: "Feb 2026",
+  //   location: "New Delhi, India",
+  //   title: "IndiaAI Research Symposium",
+  //   description: "Presented [Tailor](https://tailorworkflow.com) for the TRACE Lab at the IndiaAI Impact Summit.",
+  //   link: "https://impact.indiaai.gov.in/events/research-symposium",
+  // },
   {
     date: "Dec 2025",
     location: "Kuwait City, Kuwait",
