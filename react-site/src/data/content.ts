@@ -1,11 +1,11 @@
 export const personalInfo = {
   name: "Kostadin Devedzhiev",
   email: "kgd26@cam.ac.uk",
-  tagline: "PhD Student, TRACE (Trustworthy AI) Lab, University of Cambridge",
+  tagline: "PhD Student, Trustworthy AI Lab, University of Cambridge",
   cvUrl: "./documents/cv.pdf",
   avatar: "./images/headshot.jpg",
   bio: [
-    `I'm a PhD student at the Centre for Human-Inspired AI (CHIA), University of Cambridge, in the TRACE Lab, co-supervised by Professor Umang Bhatt and Professor Adrian Weller. I study multi-agent human–AI systems, with a focus on AI security and safety.`,
+    `I'm a PhD student at the Centre for Human-Inspired AI (CHIA), University of Cambridge, in the Trustworthy AI Lab, co-supervised by Professor Umang Bhatt and Professor Adrian Weller. I study multi-agent human–AI systems, with a focus on AI security and safety.`,
     `Before Cambridge, I was a software engineer at Stellar Cyber in San Jose, California, where I built AI security tools, including a multi-agent autonomous security triage system and a language-driven security data visualisation interface, presented at RSA and Black Hat.`,
     `In my free time, I enjoy being outdoors in nature, going to music festivals, and playing racquet sports.`
   ],
@@ -217,14 +217,14 @@ export const education = [
   {
     institution: "University of Cambridge",
     degree: "Doctor of Philosophy in Human-Inspired AI",
-    details: ["TRACE Lab · Queens' College", "Co-supervised by Umang Bhatt and Adrian Weller", "Security and safety in multi-agent human–AI orchestration, including budgeted monitoring of agent swarms", "October 2026 – Present"],
+    details: ["Trustworthy AI Lab · Queens' College", "Co-supervised by Umang Bhatt and Adrian Weller", "Security and safety in multi-agent human–AI orchestration, including budgeted monitoring of agent swarms", "October 2026 – Present"],
     link: "https://www.chia.cam.ac.uk/",
     logo: "./images/cambridge-logo-trim.png"
   },
   {
     institution: "University of Cambridge",
     degree: "Master of Philosophy in Human-Inspired AI",
-    details: ["TRACE Lab · Homerton College", "Cambridge AI Research Society", "Distinction (82.6/100), ranked 1st of 26"],
+    details: ["Trustworthy AI Lab · Homerton College", "Cambridge AI Research Society", "Distinction (82.6/100), ranked 1st of 26"],
     link: "https://www.chia.cam.ac.uk/",
     transcript: "./documents/cambridge_transcript.pdf",
     logo: "./images/cambridge-logo-trim.png"
@@ -416,7 +416,7 @@ export const news = [
     date: "Oct 2026",
     location: "Cambridge, UK",
     title: "Started my PhD at Cambridge",
-    description: "Began my PhD in Human-Inspired AI at CHIA and Queens' College, in the TRACE Lab, co-supervised by Umang Bhatt and Adrian Weller.",
+    description: "Began my PhD in Human-Inspired AI at CHIA and Queens' College, in the Trustworthy AI Lab, co-supervised by Umang Bhatt and Adrian Weller.",
     link: "https://trace-lab.ai/",
   },
   {
@@ -452,7 +452,7 @@ export const news = [
   //   date: "Feb 2026",
   //   location: "New Delhi, India",
   //   title: "IndiaAI Research Symposium",
-  //   description: "Presented [Tailor](https://tailorworkflow.com) for the TRACE Lab at the IndiaAI Impact Summit.",
+  //   description: "Presented [Tailor](https://tailorworkflow.com) for the Trustworthy AI Lab at the IndiaAI Impact Summit.",
   //   link: "https://impact.indiaai.gov.in/events/research-symposium",
   // },
   {
