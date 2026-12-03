@@ -62,4 +62,4 @@ There is no CI/CD — deployment is manual copy from `react-site/dist/` to root.
 - No scroll-reveal or entrance animations
 - `.npmrc` sets `legacy-peer-deps=true` (react-simple-maps declares a React <=18 peer)
 - Logos use trimmed files (`public/images/*-trim.png`); the root `images/` folder is not rebuilt by the deploy copy, so copy new images there too
-- `resume.tex` in root is the LaTeX CV (kept in sync with website content)
+- The CV (`documents/cv.pdf`) is built from the Overleaf CV project (`cv_2026_evals_security_safety.tex`, phone number removed for the web copy); there is no LaTeX source in this repo.
